@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/wjS3upwdrkYehLxLJ">
+  <a href="https://share.google/4Tpe7zIK5BnPvogB1">
     <img src="https://img.shields.io/badge/START_JOURNEY-00CED1?style=for_the_badge&logo=github&labelColor=1A1A1A&color=00CED1" alt="Start Journey" />
   </a>
 </div>
@@ -204,14 +204,14 @@ Yes! Local co-op mode supports up to 4 players on the same device or via local n
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/wjS3upwdrkYehLxLJ">
+  <a href="https://share.google/4Tpe7zIK5BnPvogB1">
     <img src="https://img.shields.io/badge/DOWNLOAD_NOW-00CED1?style=for_the_badge&logo=github&labelColor=1A1A1A&color=00CED1" alt="Download Now" />
   </a>
 </div>
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/wjS3upwdrkYehLxLJ">
+  <a href="https://share.google/4Tpe7zIK5BnPvogB1">
     <img src="https://img.shields.io/badge/JOIN_COMMUNITY-00CED1?style=for_the_badge&logo=github&labelColor=1A1A1A&color=00CED1" alt="Join Community" />
   </a>
 </div>
